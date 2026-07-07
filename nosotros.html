@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros</title>
+    <link rel="stylesheet" href="estilogeneral.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="img/2322876.png" type="image/x-icon">
+
+    <style>
+        main{
+            padding: 5px;
+            gap: 8px;
+            background-color: brown;
+            display: grid;
+            width: 50%;
+            height: 650px;
+            margin: auto;
+            grid-template-areas:   "texto texto port"
+                                   "texto texto port"
+                                   "img1 img2 port";
+            grid-template-columns: 2fr 2fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+        }
+
+        section, article, aside{
+            height: 100%;
+            width: 100%;
+        }
+
+        section{
+            grid-area: texto;
+            background-color: white;
+        }
+
+        main section{
+            font-size: 21px;
+        }
+        main section hr{
+            margin: 30px;
+            border: 2px dashed brown;
+        }
+
+        .uno{
+            grid-area: img1;
+        }
+
+        .dos{
+            grid-area: img2;
+        }
+
+        aside{
+            background-color: white;
+            grid-area: port;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        section h3,p{
+            padding: 8px;
+            font-size: 19px;
+        }
+
+        .uno, .dos{
+            background-color: white;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .uno img, .dos img{
+            width: 97%;
+            height: 96%;
+            object-fit: cover;
+        }
+
+        aside img{
+            width: 93%;
+            height: 98%;
+            object-fit: cover;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="contenedor">
+
+        <audio src="audio/Afternoon Clouds BG LOOP.ogg" autoplay loop></audio>
+
+        <div id="cabecera">
+            <header>
+                <h1><i><a href="index.html">La Taza Caliente</a></i></h1>
+            </header>
+
+            <nav>
+                <li><a href="index.html"><i class="fa-regular fa-house"></i> INICIO</a></li> 
+                <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i></i> NOSOTROS</a></li> 
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-regular fa-image"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="promociones.html"><i class="fa-solid fa-gift"></i> PROMOCIONES</a></li>
+                <li><a href="combos.html"><i class="fa-solid fa-mug-saucer"></i> COMBOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-phone"></i></i> CONTACTOS</a></li>
+            </nav>
+        </div>
+
+        <br><br>
+
+        <div id="contenido">
+            <main>
+                <section>
+                    <h3><strong>¿Quienes somos?</strong></h3>
+                    <hr>
+                    <p>En "La Taza Caliente", creemos que una buena taza de café es mucho más que una bebida: es el inicio de una buena conversación, un momento de pausa en un día agitado y la excusa perfecta para encontrarse con quienes más queremos. <br>
+
+                    Nacimos con el sueño de crear un refugio acogedor en el corazón     de la ciudad; un espacio donde el aroma a grano recién molido te   da la bienvenida y cada detalle está pensado para hacerte sentir     en casa. Trabajamos de la mano con productores locales para        asegurar que cada taza que servimos tenga la máxima calidad y un    sabor inolvidable. <br><br>
+                        
+                    No solo servimos café; creamos momentos. ¡Estamos felices de recibirte y de formar parte de tu rutina diaria!</p>
+                    <hr>
+                </section>
+
+
+                <article class="img uno">
+                    <img src="img/img1.webp" alt="">
+                </article>
+                <article class="img dos">
+                    <img src="img/img2.jpeg" alt="">
+                </article>
+
+
+                <aside>
+                    <img src="img/verticalimg.avif" alt="">
+                </aside>
+            </main>
+
+            <footer>
+                <br><br><br>
+            <a href="https://x.com/Starbucks" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.facebook.com/groups/543605599954540?locale=es_LA" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/fifty_coffees" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@coffeeebym" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+        </footer>
+        </div>
+
+    </div>
+</body>

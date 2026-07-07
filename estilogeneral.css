@@ -1,0 +1,89 @@
+:root{
+    --color1: blue;
+    --color2: brown;
+    --color3: white;
+    --color4: black;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+/*CABECERA*/
+
+header{
+    font-size: 40px;
+    line-height: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+header h1 a{
+    color: black;
+    text-decoration: none;
+}
+
+header h1:hover{
+    filter: contrast(0.3);
+}
+
+nav, nav li a{
+    color: var(--color2);
+    text-decoration: none;
+    list-style-type: none;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+nav li a{
+    margin: 10px;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+nav li a:hover{
+    background-color: var(--color2);
+    color: var(--color3);
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+#cabecera{
+    background-color: white;
+    padding-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/*Pie de pagina*/
+
+footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+footer a{
+    color: var(--color4);
+    text-decoration: none;
+    margin: 5px;
+    font-size: 20px;
+}
+
+footer a:hover{
+    color: var(--color2);
+    transition: 0.3s;
+}

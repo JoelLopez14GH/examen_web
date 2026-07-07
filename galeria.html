@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería</title>
+    <link rel="stylesheet" href="estilogeneral.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="img/2322876.png" type="image/x-icon">
+
+    <style>
+        main{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0px auto;
+            box-sizing: border-box;
+        }
+
+        main h2{
+            color: var(--color2)
+        }
+
+        main article{
+            padding: 10px;
+            width: 20%;
+            min-width: 300px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        main article img{
+            width: 100%;
+            height: auto;
+            filter: contrast(0.6);
+            box-shadow: 5px 5px 5px;
+        }
+
+        main article img:hover{
+            filter: contrast(1);
+            transition: 0.4s;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="contenedor">
+
+        <audio src="audio/Afternoon Clouds BG LOOP.ogg" autoplay loop=""></audio>
+
+         <div id="cabecera">
+            <header>
+                <h1><i><a href="index.html">La Taza Caliente</a></i></h1>
+            </header>
+
+            <nav>
+                <li><a href="index.html"><i class="fa-regular fa-house"></i> INICIO</a></li> 
+                <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i></i> NOSOTROS</a></li> 
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-regular fa-image"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="promociones.html"><i class="fa-solid fa-gift"></i> PROMOCIONES</a></li>
+                <li><a href="combos.html"><i class="fa-solid fa-mug-saucer"></i> COMBOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-phone"></i></i> CONTACTOS</a></li>
+            </nav>
+        </div>
+
+        <main>
+            <article>
+                <img src="img/imagen1.jpg" alt="Imagen 1">
+                <h2><i>Imagen 1</i></h2>
+            </article>
+
+            <article>
+                <img src="img/imagen2.jpg" alt="Imagen 2">
+                <h2><i>Imagen 2</i></h2>
+            </article>
+
+            <article>
+                <img src="img/imagen3.jpg" alt="Imagen 3">
+                <h2><i>Imagen 3</i></h2>
+            </article>
+
+            <article>
+                <img src="img/imagen4.webp" alt="Imagen 4">
+                <h2><i>Imagen 4</i></h2>
+            </article>
+
+            <article>
+                <img src="img/imagen5.jpg" alt="Imagen 5">
+                <h2><i>Imagen 5</i></h2>
+            </article>
+
+            <article>
+                <img src="img/imagen6.avif" alt="Imagen 6">
+                <h2><i>Imagen 6</i></h2>
+            </article>
+        </main>
+
+        <footer>
+            <a href="https://x.com/Starbucks" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.facebook.com/groups/543605599954540?locale=es_LA" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/fifty_coffees" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@coffeeebym" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+        </footer>
+
+
+
+
+
+
+    </div>
+
+
+</body>
+</html>

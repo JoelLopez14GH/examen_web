@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones</title>
+    <link rel="stylesheet" href="estilogeneral.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="img/2322876.png" type="image/x-icon">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.all.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+    <script>
+      $(function(){
+        $("#BotonVentana").click(function(){
+            //funciones de jquery para las ventanas            
+            Swal.fire({
+            title: "Cupo Reclamado!",
+            icon: "success",
+            draggable: true
+        });
+        });
+      });
+    </script>
+
+    <style>
+
+        /*General*/
+
+        main{
+            width: 600px;
+            height: 360px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /*Titulo y subtitulo*/
+
+        article{
+            color: brown;
+            font-size: 10px;
+            text-align: center;
+            height: 100px;
+        }
+
+        /*Promo usando keyframe*/
+
+        aside{
+            background-color: rgb(255, 255, 207);
+            width: 450px;
+            height: 230px;
+            margin: auto;
+            border: 1px dashed brown;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            text-align: center;
+            list-style: none;
+            box-shadow: rgb(255, 236, 142) 2px 2px 10px;
+
+            animation-name: promo;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes promo{
+            0%{
+                width: 450px;
+                height: 230px;
+            }
+            50%{
+                width: 460px;
+                height: 240px;
+            }
+        }
+
+        /*Boton*/
+
+        input{
+            background-color: brown;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            padding-left: 18px;
+            padding-right: 18px;
+            border-radius: 5px;
+
+            animation-name: boton;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes boton{
+            0%{
+                padding: 10px;
+                padding-left: 18px;
+                padding-right: 18px;
+                font-size: 14px;
+            }
+            50%{
+                padding: 12px;
+                padding-left: 20px;
+                padding-right: 20px;
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 640px){
+            article{
+                width: 70%;
+                margin: auto;
+            }
+
+            aside{
+                width: 350px;
+                height: 150px;
+                font-size: 12px;
+            }
+
+            input{
+                font-size: 12px;
+                padding: 10px;
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            @keyframes promo {
+                0%{
+                    width: 350px;
+                    height: 150px;
+                }
+                50%{
+                    width: 360px;
+                    height: 160px;
+                }
+            }
+            @keyframes boton {
+                0%{
+                    font-size: 12px;
+                }
+                50%{
+                    font-size: 13px;
+                }
+            }
+
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <div id="contenedor">
+
+        <audio src="audio/Afternoon Clouds BG LOOP.ogg" autoplay loop></audio>
+
+        <div id="cabecera">
+            <header>
+                <h1><i><a href="index.html">La Taza Caliente</a></i></h1>
+            </header>
+
+            <nav>
+                <li><a href="index.html"><i class="fa-regular fa-house"></i> INICIO</a></li> 
+                <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i></i> NOSOTROS</a></li> 
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-regular fa-image"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="promociones.html"><i class="fa-solid fa-gift"></i> PROMOCIONES</a></li>
+                <li><a href="combos.html"><i class="fa-solid fa-mug-saucer"></i> COMBOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-phone"></i></i> CONTACTOS</a></li>
+            </nav>
+        </div>
+
+        <br><br>
+
+        <div id="contenido">
+            
+            <main>
+                <article>
+                    <h1><i class="fa-solid fa-mug-hot"></i> Promociones por temporada de heladas <i class="fa-solid fa-snowflake"></i></h1>
+                    <br>
+                    <p>No dejes que la baja temperatura congele tu día. En <i>"La Taza Caliente"</i> te plantamos cara a la helada con nuestro menú especial de invierno.</p>
+                </article>
+                <br>
+                <aside>
+                    <h2>¡Promo Días Cafeteros!</h2>
+                    <p>
+                        Disfrute de un 2x1 en Café Americano y Café con Leche
+                    </p>
+                    <br>
+                    <input type="button" id="BotonVentana" value="Reclamar Cupo">
+                </aside>
+            </main>
+
+            <br>
+
+            <footer>
+            <a href="https://x.com/Starbucks" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.facebook.com/groups/543605599954540?locale=es_LA" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/fifty_coffees" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@coffeeebym" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+        </footer>
+        </div>
+
+    </div>
+</body>

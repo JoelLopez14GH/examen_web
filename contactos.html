@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link rel="stylesheet" href="estilogeneral.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="img/2322876.png" type="image/x-icon">
+
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            background: linear-gradient(to right, rgb(199, 173, 173), white);
+        }
+
+        #contenido{
+            display: flex;
+            justify-content: center;
+            gap: 60px ;
+        }
+
+        /*Informacion*/
+
+        #tablas, #formulario, #mapa{
+            font-family: 'Trebuchet MS', 'Lucida Sans   Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        #tablas{
+            width: 500px;
+            height: 400px;
+        }
+
+        tr, td{
+            padding: 8px;
+        }
+
+        h3{
+            color: red;
+            text-align: center;
+        }
+
+        /*formulario*/
+
+        #formulario{
+            border: 1px solid grey;
+            height: 550px;
+        }
+
+        form{
+            padding: 10px;
+        }
+
+        label{
+            font-size: 18px;
+        }
+
+        input, textarea{
+            font-size: 16px;
+            padding: 6px;
+            font-family: 'Trebuchet MS', 'Lucida Sans  Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        input{
+            width: 95.5%;
+        }
+
+        #boton input{
+            background-color: grey;
+            color: white;
+            width: 100%;
+        }
+
+        /*mapa*/
+
+        #mapa{
+            margin: auto;
+            height: 700px;
+            width: 1100px;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="contenedor">
+
+        <audio src="audio/Afternoon Clouds BG LOOP.ogg" autoplay loop></audio>
+
+        <div id="cabecera">
+            <header>
+                <h1><i><a href="index.html">La Taza Caliente</a></i></h1>
+            </header>
+
+            <nav>
+                <li><a href="index.html"><i class="fa-regular fa-house"></i> INICIO</a></li> 
+                <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i></i> NOSOTROS</a></li> 
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-regular fa-image"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="promociones.html"><i class="fa-solid fa-gift"></i> PROMOCIONES</a></li>
+                <li><a href="combos.html"><i class="fa-solid fa-mug-saucer"></i> COMBOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-phone"></i></i> CONTACTOS</a></li>
+            </nav>
+        </div>
+
+        <div id="contenido">
+            <section id="tablas">
+                <h3>Informacion de contacto</h3>
+                <table>
+                    <tr>
+                        <td class="titulos">Dirección:</td>
+                        <td>Av. CTM, Cozumel entre 1era, Zazil-ha, 77720 Playa del Carmen, Q.R., México</td>
+                    </tr>
+
+                    <tr>
+                        <td class="titulos">Teléfono:</td>
+                        <td>+52 984 859 2921</td>
+                    </tr>
+
+                    <tr>
+                        <td class="titulos">Email:</td>
+                        <td>latazacaliente@gmail.com</td>
+                    </tr>
+                </table>
+                <h3>Horario de atención:</h3>
+                <p>Lunes a Viernes, de 5am hasta las 8pm</p>
+            </section>
+
+            <section id="formulario">
+                <h3>Dejanos tu comentario</h3>
+                <form action="" method="get">
+                    <label for="">Nombre y Apellido:</label><br>
+                    <input type="text" name="nombre" placeholder="Ingrese aquí" required><br>
+
+                    <label for="">Teléfono</label><br>
+                    <input type="tel" name="telefono" placeholder="### ### ###" maxlength="9" required><br>
+
+                    <label for="">Correo Electrónico:</label><br>
+                    <input type="email" name="correo" placeholder="anonimo@dominio.com" required><br>
+
+                    <label for="">RUC (Opcional):</label><br>
+                    <input type="text" name="ruc" placeholder="11 digitos" maxlength="11"><br>
+
+                    <label for="text">Mensaje:</label><br>
+                    <textarea name="" rows="9" cols="35" placeholder="Aquí puedes comentarnos sobre que te pareció esta experiencia..."></textarea>
+
+                    <div id="boton"><input type="submit" value="Enviar"></div>
+                </form>
+            </section>
+        </div>
+        <br><br>
+        <section id="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3733.7987512669188!2d-87.06550712475403!3d20.63705828091607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4e434c9a73df89%3A0xefe8ed533b1b9147!2sFifty%20Coffee!5e0!3m2!1ses-419!2spe!4v1781284925827!5m2!1ses-419!2spe" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+
+
+    </div>
+</body>

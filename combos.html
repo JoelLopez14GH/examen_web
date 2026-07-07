@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combos</title>
+    <link rel="stylesheet" href="estilogeneral.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="img/2322876.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="Bootstrap/css/bootstrap-grid.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.all.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+    <script>
+      $(function(){
+        $(".btn").click(function(){
+            //funciones de jquery para las ventanas            
+            Swal.fire({
+            title: "Tu pedido ha sido solicitado!",
+            icon: "success",
+            draggable: true
+        });
+        });
+      });
+    </script>
+
+    <style>
+
+        /*Titulo y subtitulo*/
+
+        article{
+            margin: auto;
+            text-align: center;
+            width: 60%;
+            color: brown;
+        }
+        
+        /*Editando textos*/
+
+        .col{
+            border: 1px solid grey;
+            color: brown;
+            font-size: 25px;
+        }
+
+
+        /*Insercion de botones*/
+
+        button{
+            position: relative;
+            left: 100%;
+            bottom: 10%;
+            transform: translate(-100%);
+        }
+
+        .btn h2{
+            text-align: end;
+        }
+
+        .btn{
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        /*Cuadrando imágenes*/
+
+        .col img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <div id="contenedor">
+
+        <audio src="audio/Afternoon Clouds BG LOOP.ogg" autoplay loop></audio>
+
+        <div id="cabecera">
+            <header>
+                <h1><i><a href="index.html">La Taza Caliente</a></i></h1>
+            </header>
+
+            <nav>
+                <li><a href="index.html"><i class="fa-regular fa-house"></i> INICIO</a></li> 
+                <li><a href="nosotros.html"><i class="fa-solid fa-user-group"></i></i> NOSOTROS</a></li> 
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-regular fa-image"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="promociones.html"><i class="fa-solid fa-gift"></i> PROMOCIONES</a></li>
+                <li><a href="combos.html"><i class="fa-solid fa-mug-saucer"></i> COMBOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-phone"></i></i> CONTACTOS</a></li>
+            </nav>
+        </div>
+
+        <br><br>
+
+        <div id="contenido">
+            <article>
+                <h1>Cartilla de Combos Matutinos</h1>
+                <p>
+                    "Hacemos tus mañanas más simples y tus tardes más productivas. Nuestra selección de Combos Especiales une tu dosis diaria de energía con desayunos y snacks listos para llevar o disfrutar con calma en nuestro espacio. Rápido, delicioso y diseñado para acompañar tu ritmo."
+                </p>
+            </article>
+                <br><br>
+            <aside>
+                <div class="container">
+                    <div class="row">
+                        <div class="col img d-flex justify-content-center align-items-center p-0">
+                            <img src="img/cafeconpandulce.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col img d-flex justify-content-center align-items-center p-0">
+                            <img src="img/lecheconsandwich.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <h2>Combo Endulzado</h2>
+                            <p>1 Café Negro + 3 Panes dulces</p>
+                            <button type="button" class="btn btn-secondary">
+                                <h2>S/ 7.00</h2>
+                            </button>
+                        </div>
+                        <div class="col">
+                            <h2>Combo Múltiple</h2>
+                            <p>1 Café con Leche + 2 Sandwich de jamón y queso</p>
+                            <button type="button" class="btn btn-secondary">
+                                <h2>S/ 7.00</h2>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col img d-flex justify-content-center align-items-center p-0">
+                            <img src="img/cafeconpastel2.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col img d-flex justify-content-center align-items-center p-0">
+                            <img src="img/cafeconempanadaia.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <h2>Combo Energético</h2>
+                            <p>1 Café Negro + 1 Torta de Chocolate</p>
+                            <button type="button" class="btn btn-secondary">
+                                <h2>S/ 4.50</h2>
+                            </button>
+                        </div>
+                        <div class="col">
+                            <h2>Combo Salado</h2>
+                            <p>1 Café Negro + 2 Empanadas (pollo y carne)</p>
+                            <button type="button" class="btn btn-secondary">
+                                <h2>S/ 6.00</h2>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col img d-flex justify-content-center align-items-center p-0">
+                            <img src="img/comboamistoso.jpeg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <h2>Combo Amistoso</h2>
+                            <p>3 Cafés Negro + 6 Tortas de Chocolate</p>
+                            <button type="button" class="btn btn-secondary">
+                                <h2>S/ 15.00</h2>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+
+            <footer>
+                <br><br><br>
+            <a href="https://x.com/Starbucks" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.facebook.com/groups/543605599954540?locale=es_LA" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/fifty_coffees" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@coffeeebym" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+        </footer>
+        </div>
+
+    </div>
+</body>
